@@ -1,0 +1,22 @@
+
+.sidebar { background-color: #e3f2fd; }
+.content { background-color: #f1f8e9; }
+.content-card { background-color: #c8e6c9; }
+.sidebar-title { border-bottom: 1px solid #90caf9; }
+
+.sidebar-menu .bi {
+    width: 1.25rem;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* активный / наведённый пункт */
+.sidebar-menu a:hover,
+.sidebar-menu a.active,
+.sidebar-menu a[aria-current="page"] {
+    background-color: #bbdefb;
+}
+.sidebar-menu a.active,
+.sidebar-menu a[aria-current="page"] {
+    font-weight: 600;
+}
