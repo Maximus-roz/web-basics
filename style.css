@@ -20,3 +20,9 @@
 .sidebar-menu a[aria-current="page"] {
     font-weight: 600;
 }
+
+.card-img-fixed {
+    width: auto;
+    height: 80px;
+    object-fit: contain;
+}
