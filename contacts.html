@@ -3,30 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Контакты</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Сетка 3/12 + 9/12 (Bootstrap)</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
 <div class="container-fluid min-vh-100 p-3">
     <div class="row g-3 min-vh-100">
 
+        <!-- Sidebar (3/12) -->
         <aside class="col-3 d-flex flex-column p-3 rounded sidebar">
             <h3 class="sidebar-title d-flex align-items-center gap-2 fs-5 pb-2 mb-3">
                 <i class="bi bi-journal-text text-primary"></i>
                 Меню
             </h3>
+
             <ul class="list-unstyled mb-0 d-flex flex-column gap-2 sidebar-menu">
-                <li><a href="index.html" class="d-flex align-items-center gap-2 px-2 py-2 rounded text-decoration-none text-primary">
-                    <i class="bi bi-house-check"></i> Главная</a></li>
-                <li><a href="categories.html" class="d-flex align-items-center gap-2 px-2 py-2 rounded text-decoration-none text-primary">
-                    <i class="bi bi-bar-chart-steps"></i> Категории</a></li>
-                <li><a href="orders.html" class="d-flex align-items-center gap-2 px-2 py-2 rounded text-decoration-none text-primary">
-                    <i class="bi bi-cart"></i> Заказы</a></li>
-                <li><a href="contacts.html" aria-current="page" class="d-flex align-items-center gap-2 px-2 py-2 rounded text-decoration-none text-primary">
-                    <i class="bi bi-person-fill-add"></i> Контакты</a></li>
+                <li>
+                    <a href="index.html" class="d-flex align-items-center gap-2 px-2 py-2 rounded text-decoration-none text-primary">
+                        <i class="bi bi-house-check"></i>
+                        Главная
+                    </a>
+                </li>
+                <li>
+                    <a href="categories.html" class="d-flex align-items-center gap-2 px-2 py-2 rounded text-decoration-none text-primary">
+                        <i class="bi bi-bar-chart-steps"></i>
+                        Категории
+                    </a>
+                </li>
+                <li>
+                    <a href="orders.html" class="d-flex align-items-center gap-2 px-2 py-2 rounded text-decoration-none text-primary">
+                        <i class="bi bi-cart"></i>
+                        Заказы
+                    </a>
+                </li>
+                <li>
+                    <a href="contacts.html" aria-current="page" class="d-flex align-items-center gap-2 px-2 py-2 rounded text-decoration-none text-primary">
+                        <i class="bi bi-person-fill-add"></i>
+                        Контакты
+                    </a>
+                </li>
             </ul>
+
+            <!-- Заглушка пользователя, прижатая к низу -->
             <div class="d-flex align-items-center gap-2 mt-auto pt-2 border-top">
                 <i class="bi bi-person-circle fs-4 text-primary"></i>
                 <select class="form-select form-select-sm" aria-label="Выбор пользователя">
@@ -37,17 +61,52 @@
             </div>
         </aside>
 
+        <!-- Content (9/12) -->
         <main class="col-9 p-3 rounded content">
             <h2 class="text-center mb-3 fs-4">Контакты</h2>
-            <div class="row g-3">
-                <div class="col-4"><div class="p-3 rounded text-center content-card">Заказ 1</div></div>
-                <div class="col-4"><div class="p-3 rounded text-center content-card">Заказ 2</div></div>
-                <div class="col-4"><div class="p-3 rounded text-center content-card">Заказ 3</div></div>
+
+            <div class="row g-4">
+                <!-- Левая колонка: форма -->
+                <div class="col-md-6 col-lg-6">
+                    <div class="card">
+                        <div class="card-body">
+                             <form>
+                                <div class="input-group mb-3">
+                                    <input type="text" class="form-control" placeholder="Имя" aria-label="Имя">
+                                </div>
+
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text" id="basic-addon1">@</span>
+                                    <input type="text" class="form-control" placeholder="Почта" aria-label="Почта" aria-describedby="basic-addon1">
+                                </div>
+
+                                <div class="input-group">
+                                    <span class="input-group-text">Сообщение</span>
+                                    <textarea class="form-control" aria-label="Сообщение" rows="4"></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary mt-3">Отправить</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая колонка: заголовок + заглушка -->
+                <div class="col-md-6 col-lg-6">
+                    <h3 class="fs-5 mb-3">Наши контакты</h3>
+
+                    <!-- Заглушка (пока не реализуем) -->
+                    <div class="p-3 rounded content-card text-center text-muted">
+                        Здесь будет карта / адрес / телефон
+                    </div>
+                </div>
             </div>
         </main>
 
     </div>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Bootstrap 5 JS (не обязателен для этой разметки, но полезен для будущих компонентов) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>
